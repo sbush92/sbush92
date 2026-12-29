@@ -58,11 +58,27 @@ Ansible • Kubernetes • Azure • Networking • SRE • API Development • 
 
 | Project | Description | Tech |
 |--------|------------|------|
-| [Portfolio](https://github.com/sbush92/Portfolio) | Personal portfolio showcasing projects and experience | Angular, TypeScript |
-| [ETH-Swap](https://github.com/sbush92/ETH-Swap) | Ethereum-based token swap platform | Solidity, Web3.js |
-| [LawnBot](https://github.com/sbush92/lawnbot) | Automated lawn care scheduling system | Python, Flask |
-| [Angular Frontend](https://github.com/sbush92/angular-frontend) | Modern Angular frontend application | Angular |
-| [Ionic Portfolio App](https://github.com/sbush92/portfolio-app-ionic) | Mobile portfolio application | Ionic, Angular |
+| [Job Alerts](https://github.com/sam-bush-projects/job-alerts) | Watches company career pages and emails you when a new job matches your keywords | TypeScript, Next.js, Fastify, PostgreSQL, Redis |
+| [Chin Up](https://github.com/sam-bush-projects/chin-up) ([play it](https://chinup.samuelbush.me)) | Party guessing game for your phone: hold it to your forehead, hear the clues, and tilt to answer | TypeScript, Vite, Cloudflare |
+| [AI Bootstrap](https://github.com/sam-bush-projects/ai-bootstrap) | Template repository that lets AI agents plan, build and test code while a human approves every spec | TypeScript, Node.js, Claude Code, GitHub Actions |
+| [Portfolio](https://github.com/sam-bush-projects/Portfolio) ([live site](https://samuelbush.me)) | My personal site: a React app and a small API, running on my own Kubernetes cluster | React, TypeScript, Express, PostgreSQL, Kubernetes |
+
+### In Progress
+
+| Project | Description | Tech |
+|--------|------------|------|
+| [Travel Map](https://github.com/sam-bush-projects/travel-map) | Prototype of a map that starts dark and clears along the path you travelled, from your own Google Timeline export | TypeScript, MapLibre GL, Vite |
+| [Outfit Picker](https://github.com/sam-bush-projects/outfit-picker) | Suggests an outfit you already like for today's weather and occasion | TypeScript, Vite |
+| [Car Negotiator](https://github.com/sam-bush-projects/car-negotiator) | Estimates a fair price for a used car from similar local listings; negotiating with dealers by email comes later | TypeScript |
+| [Anime Notify](https://github.com/sam-bush-projects/anime-notify) | Will send a push notification when a new subtitled episode of a show you follow is due | TypeScript, Cloudflare Workers |
+
+### Earlier Work
+
+| Project | Description | Tech |
+|--------|------------|------|
+| [LawnBot](https://github.com/sbush92/lawnbot) | Simulation of a lawn-mowing robot that runs in the browser | JavaScript, Sass |
+
+More projects are on [my portfolio site](https://samuelbush.me/work).
 
 ---
 
